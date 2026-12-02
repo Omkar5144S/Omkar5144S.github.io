@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.omkar.lockedin",
+    "sha256_cert_fingerprints": ["1F:35:E2:43:DB:C9:49:78:62:64:FD:5C:ED:78:8D:0A:85:93:9D:43:B7:33:4E:82:5E:8D:50:4E:19:D0:89:59"]
+  }
+}]
